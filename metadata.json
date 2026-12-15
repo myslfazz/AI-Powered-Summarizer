@@ -1,0 +1,6 @@
+{
+  "name": "AI Summarizer",
+  "description": "Enterprise intelligence workspace that analyzes dense PDF, Word, PowerPoint, and Excel files alongside video links and uploads with interactive 3D knowledge graphs and multi-format brief exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
